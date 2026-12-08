@@ -1897,12 +1897,12 @@ function glAurora(cv, cfg) {
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce) return;
   var items = els.map(function (el) {
-    var m = /^(\d+)(.*)$/.exec(el.textContent.trim());
-    return m ? { el: el, to: parseInt(m[1], 10), suffix: m[2], final: el.textContent } : null;
+    var m = /^(\D*)(\d+)(.*)$/.exec(el.textContent.trim());
+    return m ? { el: el, pre: m[1], to: parseInt(m[2], 10), suffix: m[3], final: el.textContent } : null;
   }).filter(Boolean);
   var DURATION = 1700, running = false, done = false, raf = 0;
   function ease(t) { return 1 - Math.pow(1 - t, 3); }
-  function set(v) { items.forEach(function (it) { it.el.textContent = Math.round(it.to * v) + it.suffix; }); }
+  function set(v) { items.forEach(function (it) { it.el.textContent = it.pre + Math.round(it.to * v) + it.suffix; }); }
   function run() {
     if (running) return;
     running = true; done = true;
