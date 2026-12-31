@@ -2211,8 +2211,23 @@ html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):
 @media (max-width: 640px) { .principles.principles-4 { grid-template-columns: minmax(0, 1fr); } }
 
 /* About: tighter space between colleagues slider and closing quote */
-.tst-more { margin: 0 !important; }
 .page[data-page="about"] .quote { padding-block: 24px 0 !important; }
+
+/* One consistent style for all section titles */
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body .sec-head h2, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body .home-cta h2, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body .wk-head h2 { font-size: clamp(32px, 3.6vw, 44px) !important; font-weight: 600 !important; letter-spacing: -0.02em !important; line-height: 1.1 !important; }
+#sel-h { font-size: clamp(32px, 3.6vw, 44px) !important; font-weight: 600 !important; letter-spacing: -0.02em !important; line-height: 1.1 !important; }
+
+/* One consistent gap between sections on every page (96px desktop, 64px phone) */
+:root { --sec-gap: 96px; --head-gap: 40px; }
+@media (max-width: 700px) { :root { --sec-gap: 64px; --head-gap: 32px; } }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > section, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .quote, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .pg-cta, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .home-cta, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .stats-sec { padding-block: 0 !important; margin-block: 0 !important; }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .hero, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .pg-head, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > .ab { padding-bottom: 0 !important; margin-bottom: 0 !important; }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page > * + *:not(.ct-note) { margin-top: var(--sec-gap) !important; }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page .sec-head, html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page .wk-head { margin: 0 0 var(--head-gap) !important; }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page #cases .wk-grp { margin: 0 !important; }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body main .page #cases { display: flex; flex-direction: column; gap: var(--sec-gap); }
+html body main#top { padding-bottom: var(--sec-gap) !important; }
+html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):not([data-f]):not([data-g]):not([data-h]):not([data-i]):not([data-j]) body .case .tags span:last-child .tn { margin-right: .3em; font-style: normal; color: #1C1B1A !important; -webkit-text-fill-color: #1C1B1A !important; font-weight: 900 !important; }
 </style>
 
 
