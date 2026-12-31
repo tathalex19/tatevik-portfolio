@@ -1443,15 +1443,15 @@ h1 .wave { font-style:normal; font-size:.78em; line-height:1; display:inline-blo
       </div>
       </section>
 
-      <section class="quote" aria-label="In my words">
-      <blockquote>“I love turning user behaviour into small decisions that make a product feel easier. <em>Numbers tell me where to look, people tell me why.</em>”</blockquote>
-      <cite>In my words</cite>
-    </section>
-
       <section class="tst-more" aria-labelledby="more-h">
         <div class="sec-head"><h2 id="more-h">More from colleagues</h2></div>
         <div class="tst-slider"><div class="tst-track" id="tst-track2" role="region" aria-label="More colleague recommendations, scroll horizontally" tabindex="0"><figure class="tst"><blockquote><p>“She consistently approached projects with both creativity and strategic thinking, not just focusing on how things look, but also on how they perform and how users actually experience them.”</p></blockquote><figcaption><span class="tst-av" aria-hidden="true">AA</span><span class="tst-who"><b>Ani Arevshatyan</b><span>Senior UX Researcher</span><span>Picsart</span></span></figcaption></figure><figure class="tst"><blockquote><p>“You can trust Tatevik to run with any project, as her natural empathy makes her the ideal person to be the voice of a user as she discovers their best experience.”</p></blockquote><figcaption><span class="tst-av" aria-hidden="true">PK</span><span class="tst-who"><b>Peter Kerr</b><span>Staff Content Designer &amp; UX Writer</span><span>Picsart</span></span></figcaption></figure><figure class="tst"><blockquote><p>“I really admire how detail-oriented, reliable, and hardworking she is. You can always count on her dedication and professionalism.”</p></blockquote><figcaption><span class="tst-av" aria-hidden="true">DM</span><span class="tst-who"><b>Diana Melkonyan</b><span>SEO Manager</span><span>Picsart Armenia</span></span></figcaption></figure><figure class="tst"><blockquote><p>“She approaches problems with clarity and structure, and is very good at turning complex requirements into user-friendly solutions. Her work shows strong ownership, from early exploration through to polished execution.”</p></blockquote><figcaption><span class="tst-av" aria-hidden="true">SA</span><span class="tst-who"><b>Syuzi Arakelyan</b><span>Product Designer</span><span>Picsart</span></span></figcaption></figure><figure class="tst"><blockquote><p>“Tatevik’s collaborative spirit, coupled with a strong dedication to delivering exceptional work, makes working with her an absolute delight. She’s a creative problem solver with deep care towards users and their goals.”</p></blockquote><figcaption><span class="tst-av" aria-hidden="true">AA</span><span class="tst-who"><b>Agate Avetisyan</b><span>Growth &amp; Core Product Designer</span><span>Picsart</span></span></figcaption></figure></div><div class="tst-ctl"><button type="button" class="tst-btn" id="tst-prev2" aria-label="Previous recommendations"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg></button><button type="button" class="tst-btn" id="tst-next2" aria-label="Next recommendations"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button></div></div>
       </section>
+
+      <section class="quote" aria-label="In my words">
+      <blockquote>“I love turning user behaviour into small decisions that make a product feel easier. <em>Numbers tell me where to look, people tell me why.</em>”</blockquote>
+      <cite>In my words</cite>
+    </section>
 
       <div class="pg-cta">
         <a class="pill-link" href="#work">View my work <span aria-hidden="true"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a>
@@ -2209,6 +2209,10 @@ html:root:not([data-a]):not([data-b]):not([data-c]):not([data-d]):not([data-e]):
 .principles-4 .principle p { font-size: 17px; }
 @media (max-width: 1040px) { .principles.principles-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .principles.principles-4 { grid-template-columns: minmax(0, 1fr); } }
+
+/* About: tighter space between colleagues slider and closing quote */
+.tst-more { margin: 0 !important; }
+.page[data-page="about"] .quote { padding-block: 24px 0 !important; }
 </style>
 
 
